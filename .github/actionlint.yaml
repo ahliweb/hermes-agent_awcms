@@ -1,9 +1,5 @@
-# actionlint knows only GitHub-hosted runner labels. An org admin names the
-# larger runners. Each one therefore reads as "unknown runner label" and hides
-# the real findings, unless this file declares it.
+# actionlint knows only GitHub-hosted runner labels. This fork runs only on
+# standard GitHub-hosted runners (internal cross-portfolio standard DL-170:
+# no larger runners in public repositories), so no extra labels are declared.
 self-hosted-runner:
-  labels:
-    - ubuntu-latest-96-core
-    - ubuntu-latest-32-core
-    - ubuntu-latest-32-arm-core
-    - windows-latest-32-core
+  labels: []
